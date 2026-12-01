@@ -4,7 +4,7 @@
   "name": "GIMP",
   "description": "Create images and edit photographs.",
   "version": "3.2.2",
-  "image": "ghcr.io/containerpak/gimp@sha256:76d5e3a9e64f75237b18d54563ef9e74b2278e3700a782d0564ed3fa8a6af4ee",
+  "image": "ghcr.io/containerpak/gimp@sha256:719287a00fea2cf9283bed74a0d8792e7f9fbe9a0528e6dd8c04f167eb794976",
   "binaries": [
     "/usr/bin/gimp"
   ],
